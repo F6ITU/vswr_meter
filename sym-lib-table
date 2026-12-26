@@ -8,4 +8,5 @@
 	(lib (name "TSR_1-2450SM") (type "KiCad") (uri "${KIPRJMOD}/libs/TSR 1-2450/TSR_1-2450SM/TSR_1-2450SM.kicad_sym") (options "") (descr ""))
 	(lib (name "AD7991YRJZ-0RL") (type "KiCad") (uri "${KIPRJMOD}/libs/AD7991YRJZ-0RL/AD7991YRJZ-0RL.kicad_sym") (options "") (descr ""))
 	(lib (name "TSR_1-2450") (type "KiCad") (uri "${KIPRJMOD}/libs/TSR_1-2450/KiCad/TSR_1-2450.kicad_sym") (options "") (descr ""))
+	(lib (name "Seeed_Studio_XIAO_Series") (type "KiCad") (uri "${KIPRJMOD}/libs/Seeed_Studio_XIAO_Series.kicad_sym") (options "") (descr ""))
 )

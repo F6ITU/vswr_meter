@@ -10,4 +10,5 @@
 	(lib (name "SMA_PINS") (type "KiCad") (uri "${KIPRJMOD}/libs/SMA_PINS.pretty") (options "") (descr ""))
 	(lib (name "stip_end") (type "KiCad") (uri "${KIPRJMOD}/libs/stip_end.pretty") (options "") (descr ""))
 	(lib (name "transitions_strip") (type "KiCad") (uri "${KIPRJMOD}/libs/transitions_strip.pretty") (options "") (descr ""))
+	(lib (name "Seeed_Studio_XIAO_Series") (type "KiCad") (uri "${KIPRJMOD}/libs/Seeed_Studio_XIAO_Series.pretty") (options "") (descr ""))
 )
